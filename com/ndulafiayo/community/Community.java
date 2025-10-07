@@ -1,6 +1,6 @@
 package com.ndulafiayo.community;
 
-public class community {
+public class Community {
     private String StateName;
     private  String Capital;
     private String Knownfor;
@@ -8,7 +8,7 @@ public class community {
     private int population;
 
 
-    public  community( String StateName, String Capital, String Knownfor, int population, int numofLGA){
+    public  Community( String StateName, String Capital, String Knownfor, int population, int numofLGA){
         this.StateName = StateName;
         this.Capital = Capital;
         this.Knownfor = Knownfor;
